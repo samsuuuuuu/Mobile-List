@@ -1,0 +1,179 @@
+[
+  {
+    "id": 1,
+    "name": "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Midnight Violet, 128 GB)",
+    "image": "/images/oppo-k13x.png",
+    "rating": 4.5,
+    "ratingsCount": 13953,
+    "reviewsCount": 1243,
+    "specs": [
+      "4 GB RAM | 128 GB ROM | Expandable Upto 2 TB",
+      "16.94 cm (6.67 inch) HD+ Display",
+      "50MP + 2MP | 8MP Front Camera",
+      "6000 mAh Battery",
+      "Dimensity 6300 Processor",
+      "1 Year Manufacturer Warranty + 6 Months Accessories Warranty"
+    ],
+    "price": 11999,
+    "originalPrice": 15999,
+    "discountPercent": 25,
+    "offers": [
+      "Upto ₹9,000 Off on Exchange",
+      "Bank Offer"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Redmi Note 13 5G (Arctic White, 128 GB)",
+    "image": "/images/redmi-note-13.png",
+    "rating": 4.4,
+    "ratingsCount": 27321,
+    "reviewsCount": 2104,
+    "specs": [
+      "6 GB RAM | 128 GB ROM",
+      "16.94 cm (6.67 inch) Full HD+ AMOLED Display",
+      "50MP + 8MP | 16MP Front Camera",
+      "5000 mAh Battery with 33W Fast Charging",
+      "MediaTek Dimensity 6100+ Processor",
+      "1 Year Manufacturer Warranty"
+    ],
+    "price": 13499,
+    "originalPrice": 16999,
+    "discountPercent": 21,
+    "offers": [
+      "Upto ₹10,000 Off on Exchange",
+      "Extra ₹1,000 Off with SBI Cards"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy M14 5G (Icy Silver, 128 GB)",
+    "image": "/images/samsung-galaxy-m14.png",
+    "rating": 4.3,
+    "ratingsCount": 19876,
+    "reviewsCount": 1089,
+    "specs": [
+      "6 GB RAM | 128 GB ROM"
+    ],
+    "price": 20000,
+    "originalPrice": 25000,
+    "discountPercent": 20,
+    "offers": ["Upto ₹2,500 Off on Exchange",
+      "Bank Offer"]
+  },
+  {
+    "id": 4,
+    "name": "realme Narzo 70x 5G (Forest Green, 128 GB)",
+    "image": "/images/realme-narzo-70x.png",
+    "rating": 4.3,
+    "ratingsCount": 15420,
+    "reviewsCount": 980,
+    "specs": [
+      "6 GB RAM | 128 GB ROM | Expandable Upto 2 TB",
+      "17.07 cm (6.72 inch) Full HD+ 120Hz Display",
+      "50MP + 2MP | 8MP Front Camera",
+      "5000 mAh Battery with 45W Fast Charging",
+      "Dimensity 6100+ Processor",
+      "1 Year Manufacturer Warranty"
+    ],
+    "price": 11499,
+    "originalPrice": 14999,
+    "discountPercent": 23,
+    "offers": [
+      "Upto ₹8,500 Off on Exchange",
+      "Bank Offer"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "POCO M6 Pro 5G (Power Black, 128 GB)",
+    "image": "/images/poco-m6-pro.png",
+    "rating": 4.4,
+    "ratingsCount": 32118,
+    "reviewsCount": 2301,
+    "specs": [
+      "6 GB RAM | 128 GB ROM",
+      "17.1 cm (6.79 inch) Full HD+ 90Hz Display",
+      "50MP + 2MP | 8MP Front Camera",
+      "5000 mAh Battery with 18W Fast Charging",
+      "Snapdragon 4 Gen 2 Processor",
+      "1 Year Manufacturer Warranty"
+    ],
+    "price": 9999,
+    "originalPrice": 14999,
+    "discountPercent": 33,
+    "offers": [
+      "Upto ₹9,500 Off on Exchange",
+      "Extra ₹1,000 Off with HDFC Cards"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Motorola g45 5G (Brilliant Blue, 128 GB)",
+    "image": "/images/moto-g45.png",
+    "rating": 4.2,
+    "ratingsCount": 11204,
+    "reviewsCount": 742,
+    "specs": [
+      "8 GB RAM | 128 GB ROM | Expandable Upto 1 TB",
+      "16.94 cm (6.67 inch) HD+ 120Hz Display",
+      "50MP + 2MP | 16MP Front Camera",
+      "5000 mAh Battery with 20W Fast Charging",
+      "Snapdragon 6s Gen 3 Processor",
+      "1 Year Manufacturer Warranty"
+    ],
+    "price": 10999,
+    "originalPrice": 15999,
+    "discountPercent": 31,
+    "offers": [
+      "Upto ₹9,000 Off on Exchange",
+      "Bank Offer"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Vivo T3x 5G (Celestial Green, 128 GB)",
+    "image": "/images/vivo-t3x.png",
+    "rating": 4.4,
+    "ratingsCount": 28765,
+    "reviewsCount": 1856,
+    "specs": [
+      "6 GB RAM | 128 GB ROM | Expandable Upto 1 TB",
+      "17.07 cm (6.72 inch) Full HD+ 120Hz Display",
+      "50MP + 2MP | 8MP Front Camera",
+      "6000 mAh Battery with 44W Fast Charging",
+      "Snapdragon 6 Gen 1 Processor",
+      "1 Year Manufacturer Warranty"
+    ],
+    "price": 12999,
+    "originalPrice": 17999,
+    "discountPercent": 27,
+    "offers": [
+      "Upto ₹10,000 Off on Exchange",
+      "Extra ₹1,500 Off with Axis Cards"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Infinix Note 40X 5G (Starlit Black, 256 GB)",
+    "image": "/images/infinix-note-40x.png",
+    "rating": 4.2,
+    "ratingsCount": 9876,
+    "reviewsCount": 654,
+    "specs": [
+      "8 GB RAM | 256 GB ROM",
+      "17.14 cm (6.78 inch) Full HD+ 120Hz Display",
+      "108MP + 2MP | 8MP Front Camera",
+      "5000 mAh Battery with 18W Fast Charging",
+      "Dimensity 6300 Processor",
+      "1 Year Manufacturer Warranty"
+    ],
+    "price": 13999,
+    "originalPrice": 18999,
+    "discountPercent": 26,
+    "offers": [
+      "Upto ₹8,000 Off on Exchange",
+      "Bank Offer"
+    ]
+  }
+]
